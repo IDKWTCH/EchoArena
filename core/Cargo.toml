@@ -1,0 +1,24 @@
+[package]
+name = "echoarena-core"
+version = "0.1.0"
+edition = "2021"
+description = "Offline multi-phone sonar & stealth hide-and-seek core engine (BLE RSSI Kalman, IMU noise meter, protocol, FSM, optional chirp DSP)"
+license = "MIT"
+
+[lib]
+name = "echoarena_core"
+crate-type = ["rlib", "cdylib", "staticlib"]
+
+[[bin]]
+name = "echoarena-sim"
+path = "src/bin/sim.rs"
+
+[features]
+default = ["chirp-dsp"]
+chirp-dsp = []
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"

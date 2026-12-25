@@ -1,0 +1,41 @@
+namespace echoarena_core {
+  enum DistanceBand {
+    "Immediate",
+    "Close",
+    "Mid",
+    "Far",
+  };
+
+  enum ProximityTrend {
+    "Approaching",
+    "Stable",
+    "Receding",
+  };
+
+  enum EnvironmentPreset {
+    "OpenPark",
+    "Indoor",
+    "TightRooms",
+  };
+
+  dictionary PeerEstimateDto {
+    u8 player_id;
+    f64 raw_rssi;
+    f64 median_rssi;
+    f64 kalman_rssi;
+    f64 rssi_velocity;
+    f64 estimated_meters;
+    DistanceBand band;
+    ProximityTrend trend;
+    u64 sample_count;
+    u64 last_seen_ms;
+  };
+
+  dictionary HeartbeatDto {
+    DistanceBand band;
+    u16 bpm;
+    boolean silent;
+    u8 lub_amplitude;
+    u8 dub_amplitude;
+  };
+};

@@ -53,6 +53,7 @@ flowchart LR
 - [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) — Signal processing, Kalman RSSI smoothing, BLE packet layout, IMU noise scoring, acoustic chirp ranging, OS background constraints, and performance targets.
 - [`docs/GAME_MODES.md`](docs/GAME_MODES.md) — Classic Submarine Stealth, Blackout Hunter, Hot-Potato Sonar, and balancing knobs.
 - [`docs/ROADMAP.md`](docs/ROADMAP.md) — Phased roadmap from 2-phone MVP to full 10-player polish.
+- [`docs/INSTALL_GUIDE.md`](docs/INSTALL_GUIDE.md) — APK sideloading, HyperOS/MIUI battery setup, and 2-phone field-test checklist.
 - [`AGENTS.md`](AGENTS.md) — Quick-start context file for continuing development in future chats.
 
 ## Planned Repository Structure
@@ -72,10 +73,11 @@ EchoArena/
 └── docs/
     ├── ARCHITECTURE.md
     ├── GAME_MODES.md
-    └── ROADMAP.md
+    ├── ROADMAP.md
+    └── INSTALL_GUIDE.md
 ```
 
 ## Quick Status
 
-- **Current Stage:** Blueprint / Pre-code specification
-- **Next Concrete Milestone:** Phase 1 — 2-phone Android MVP with BLE advertising/scanning, Rust Kalman RSSI smoother, and haptic heartbeat proximity.
+- **Current Stage:** `v0.1.0` MVP built — Rust core passing 17 tests, Android Compose/BLE app with offline QR room sharing, arena knobs, 3s/3s IMU calibration, and installable release APK.
+- **Next Concrete Milestone:** Field-test `EchoArena-v0.1.0.apk` on 2 physical Android phones and wire NDK/JNI `libechoarena_core.so` bundling in CI.

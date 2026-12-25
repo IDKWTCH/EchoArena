@@ -1,0 +1,40 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer sonar ring -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#0E5E59"
+        android:strokeWidth="2.5"
+        android:pathData="M54,20 A34,34 0 1,0 53.9,20 Z" />
+    <!-- Mid sonar ring -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#1FE4D4"
+        android:strokeAlpha="0.55"
+        android:strokeWidth="2.5"
+        android:pathData="M54,32 A22,22 0 1,0 53.9,32 Z" />
+    <!-- Inner immediate ring -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#1FE4D4"
+        android:strokeWidth="3"
+        android:pathData="M54,43 A11,11 0 1,0 53.9,43 Z" />
+    <!-- Sweep line -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#1FE4D4"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M54,54 L76,32" />
+    <!-- Center node -->
+    <path
+        android:fillColor="#1FE4D4"
+        android:pathData="M54,49.5 A4.5,4.5 0 1,0 53.9,49.5 Z" />
+    <!-- Target blip -->
+    <path
+        android:fillColor="#FF4B5C"
+        android:pathData="M67,41 A3.5,3.5 0 1,0 66.9,41 Z" />
+</vector>
