@@ -18,7 +18,12 @@ android {
 
     buildTypes {
         release {
-            isMinifyEnabled = false
+            isMinifyEnabled = true
+            isShrinkResources = true
+            proguardFiles(
+                getDefaultProguardFile("proguard-android-optimize.txt"),
+                "proguard-rules.pro"
+            )
             // MVP sideload release signed with the standard debug keystore so users can install directly.
             // Replace with a dedicated release keystore before store distribution.
             signingConfig = signingConfigs.getByName("debug")
